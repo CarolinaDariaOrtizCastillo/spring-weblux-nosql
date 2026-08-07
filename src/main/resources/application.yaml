@@ -7,7 +7,7 @@ spring:
   data:
     mongodb:
       database: primera_basedatos
-      uri: mongodb+srv://carolinaortiz_db_user:S0PSpTGI4kNFHYzV@cluster0.oojbzbv.mongodb.net/?appName=Cluster0
+      uri: mongodb+srv://carolinaortiz_db_user:<password>@cluster0.oojbzbv.mongodb.net/?appName=Cluster0
 
 springdoc:
   api-docs:
